@@ -1,7 +1,7 @@
 ---
 title: Consider, if you would, your price for flight.
 date: 2026-11-20T00:00:00
-excerpt: "Motorin'" went from an antiquated word nobody really used, to a word you heard every day, multiple times a day.
+excerpt: "\"Motorin'\" went from an antiquated word nobody really used, to a word you heard every day, multiple times a day."
 image: /static/img/karaoke/motorin-nov-20-2026.jpeg
 tags:
     - cartoons
