@@ -24,6 +24,8 @@ David Rhoden with The Stacks (Andrew Donaldson, Steve Walkup, Tom Beeman) at Gas
 
 <iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=2799464594/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="http://thestacksnola.bandcamp.com/album/tangerines-and-evidence">Tangerines and Evidence by The Stacks</a></iframe>
 
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=439704471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thestacksnola.bandcamp.com/album/stacks-live-at-allways-lounge-august-9-2012">Stacks Live at Allways Lounge, August 9, 2012 by The Stacks</a></iframe>
+
 <iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/track=2426890446/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="http://thestacksnola.bandcamp.com/track/the-alligator">The Alligator by The Stacks</a></iframe>
 
 The Stacks started around 2000 to play two shows and just never managed to break up. I think there have been fifteen people in the band, with me as the only constant.
