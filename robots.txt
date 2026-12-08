@@ -1,4 +1,23 @@
 Sitemap: https://davidrhoden.com/sitemap.xml
 
-User-agent: *
-Disallow:
+# Training: no
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+Disallow: /
+
+# Search, and people asking: yes
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: HideAndSeekBot
+Allow: /
