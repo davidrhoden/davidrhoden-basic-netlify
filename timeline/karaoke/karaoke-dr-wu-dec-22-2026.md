@@ -12,7 +12,7 @@ tags:
 
 ---
 
-![cartoon of man singing "when I'd spent the last piastre I could borrow" on an invented home karaoke machine called Karaoke Nights](/static/img/karaoke/dr-wu-dec-22-2026.png)
+![cartoon of man singing "just when I'd spent the last piastre I could borrow" on an invented home karaoke machine called Karaoke Nights](/static/img/karaoke/dr-wu-dec-22-2026.png)
 
 
 Wikipedia says: 
@@ -26,3 +26,5 @@ Wikipedia says:
   _Piastre_ is another name for _kuruş_, 1⁄100 of the Turkish lira.
 
   The _piastre_ is still used in Mauritius when bidding in auction sales, similarly to the way that guineas are used at British racehorse auctions. It is equivalent to 2 Mauritian rupees.
+
+  <iframe width="768" height="432" src="https://www.youtube.com/embed/HriRoCwPy4A?si=oZXe6kH1Ber87N7b" title="YouTube video player for Doctor Wu" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
