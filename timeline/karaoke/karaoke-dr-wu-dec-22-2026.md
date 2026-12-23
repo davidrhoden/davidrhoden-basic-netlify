@@ -12,7 +12,7 @@ tags:
 
 ---
 
-![cartoon of man singing "when I'd spent the last piastre I could borrow" on an invented home karaoke machine called Karaoke Nights](/static/img/static/img/karaoke/dr-wu-dec-22-2026.png)
+![cartoon of man singing "when I'd spent the last piastre I could borrow" on an invented home karaoke machine called Karaoke Nights](/static/img/karaoke/dr-wu-dec-22-2026.png)
 
 
 Wikipedia says: 
