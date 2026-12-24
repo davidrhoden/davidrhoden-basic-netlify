@@ -2,7 +2,7 @@
 title: I was on the other side of no tomorrow.
 date: 2026-12-22T00:00:00
 excerpt: A karaoke cartoon for a song that's probably never been karaoke'd.
-image: /static/img/static/img/karaoke/dr-wu-dec-22-2026.png
+image: /static/img/karaoke/dr-wu-dec-22-2026.png
 tags:
     - cartoons
     - karaoke
