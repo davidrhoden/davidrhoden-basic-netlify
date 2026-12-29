@@ -47,24 +47,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addPlugin(eleventyNavigationPlugin);
 
-  eleventyConfig.addPlugin(pluginRss, {
-    type: "rss", // or "atom", "json"
-    outputPath: "/feed.xml",
-    collection: {
-      name: "posts",
-      limit: 9,
-    },
-    metadata: {
-      language: "en",
-      title: "David Rhoden: Painter and Drawer. New Orleans, Louisiana.",
-      subtitle: "New paintings, new drawings, occasional opinions.",
-      base: "https://davidrhoden.com/",
-      author: {
-        name: "David Rhoden",
-        email: "david@davidrhoden.com", // Optional
-      }
-    }
-  });
+  eleventyConfig.addPlugin(pluginRss);
 
   // https://www.11ty.dev/docs/data-deep-merge/
   eleventyConfig.setDataDeepMerge(true);
