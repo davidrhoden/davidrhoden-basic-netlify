@@ -381,6 +381,30 @@ export default function (eleventyConfig) {
     return content;
   });
 
+  /* Homepage responsive images - srcset via Netlify Image CDN (resizes + serves webp/avif automatically).
+     Only runs on Netlify builds because /.netlify/images does not exist in local dev. Must stay after img-dimensions. */
+  eleventyConfig.addTransform("homepage-responsive-images", function (content) {
+    if (!process.env.NETLIFY || this.page.url !== "/" || !(this.page.outputPath || "").endsWith(".html")) {
+      return content;
+    }
+    var cdn = function (src, w) {
+      return "/.netlify/images?url=" + encodeURIComponent(src) + "&amp;w=" + w;
+    };
+    return content.replace(/<img\b([^>]*)>/g, function (match, attrs) {
+      if (/\bsrcset\s*=/i.test(attrs)) return match;
+      var srcMatch = attrs.match(/\bsrc\s*=\s*"([^"]*)"/);
+      if (!srcMatch) return match;
+      var src = srcMatch[1];
+      if (!/^\/static\/img\/.+\.(jpe?g|png|webp)$/i.test(src)) return match;
+      var isThumb = /\bloading="lazy"/i.test(attrs);
+      var widths = isThumb ? [320, 480, 640, 800] : [400, 640, 768, 1024, 1536];
+      var sizes = isThumb ? "(max-width: 600px) 100vw, 400px" : "(max-width: 768px) 100vw, 768px";
+      var srcset = widths.map(function (w) { return cdn(src, w) + " " + w + "w"; }).join(", ");
+      var newAttrs = attrs.replace(srcMatch[0], 'src="' + cdn(src, isThumb ? 480 : 768) + '" srcset="' + srcset + '" sizes="' + sizes + '"');
+      return "<img" + newAttrs + ">";
+    });
+  });
+
   /* Markdown Plugins */
   let options = {
     html: true,
