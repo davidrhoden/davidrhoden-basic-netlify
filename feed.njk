@@ -22,7 +22,7 @@
     <description>{{ metadata.description }}</description>
     <language>{{ metadata.language or page.lang }}</language>
     <lastBuildDate>{{ collections.posts | getNewestCollectionItemDate | dateToRfc822 }}</lastBuildDate>
-    {%- for post in collections.posts.slice(-30) | reverse %}
+    {%- for post in collections.posts.slice(-10) | reverse %}
     {%- set absolutePostUrl %}{{ post.url | absoluteUrl(metadata.base) }}{% endset %}
     <item>
       <title>{{ post.data.title }}</title>
