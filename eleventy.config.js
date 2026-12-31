@@ -22,6 +22,7 @@ export default function (eleventyConfig) {
   eleventyConfig.on('eleventy.after', () => {
       // Concatenate the site's CSS files into a single cached stylesheet
       const cssFiles = [
+        "_includes/assets/css/fonts.css",
         "_includes/assets/css/fixed-elements.css",
         "_includes/assets/css/inline.css",
         "_includes/assets/css/slideshow.css",
